@@ -6,6 +6,14 @@ Welcome to the lemon-mart wiki!
 - Clerk, adds new items to inventory and can view inventory to take stock,
 - Manager, can access all system functionality, manager system users and lookup receipts.
 
+# Site Map
+## Unauthorize, Authorized, Cashier
+![lemonmart-sitemap](https://user-images.githubusercontent.com/822159/36319140-ff85fca8-130f-11e8-851b-c5a7a898aa67.png)
+## Clerk
+![lemonmart-sitemap1](https://user-images.githubusercontent.com/822159/36319141-019d7a20-1310-11e8-8da1-8d644e3265fc.png)
+## Manager
+![lemonmart-sitemap2](https://user-images.githubusercontent.com/822159/36319148-093d7a0a-1310-11e8-87b2-a15bd113a2a0.png)
+
 # Mock Ups
 ## Unauthorized
 ![landing_page](https://user-images.githubusercontent.com/822159/36186515-8f2d7278-110d-11e8-8ba8-76cec2ff0ee7.png)
