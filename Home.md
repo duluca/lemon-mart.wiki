@@ -1,6 +1,8 @@
 Welcome to the lemon-mart wiki!
-> LemonMart follows a router-first approach to designing a SPA app.
+> LemonMart follows a router-first approach to designing a SPA app. See the [Readme](https://github.com/duluca/lemon-mart/blob/master/README.md) for more details.
 
+Below are the design artifacts that facilitates the router-first approach.
+# Design Artifacts
 1. User Roles
   - Unauthenticated, can login to the system
   - Cashier, checks out customers buying good on the POS system,
