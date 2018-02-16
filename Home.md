@@ -1,4 +1,5 @@
 Welcome to the lemon-mart wiki!
+> LemonMart follows a router-first approach to designing a SPA app.
 
 # User Roles
 - Unauthenticated, can login to the system
@@ -13,6 +14,9 @@ Welcome to the lemon-mart wiki!
 ![lemonmart-sitemap2](https://user-images.githubusercontent.com/822159/36319148-093d7a0a-1310-11e8-87b2-a15bd113a2a0.png)
 ## Manager
 ![lemonmart-sitemap1](https://user-images.githubusercontent.com/822159/36319141-019d7a20-1310-11e8-8da1-8d644e3265fc.png)
+
+# Entities
+
 
 # Mock Ups
 ## Unauthorized
